@@ -1,0 +1,15 @@
+{
+  "/api": {
+    "target": "https://bloodlink-backend-58n0.onrender.com",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/socket.io": {
+    "target": "https://bloodlink-backend-58n0.onrender.com",
+    "secure": true,
+    "changeOrigin": true,
+    "ws": true,
+    "logLevel": "debug"
+  }
+}
